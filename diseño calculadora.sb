@@ -1,0 +1,9 @@
+'Benjamin Mejia 
+'4to Baco A  5/05/2026
+GraphicsWindow.Width = 325
+GraphicsWindow.Height = 522 
+
+GraphicsWindow.BackgroundColor = "Black"
+ 
+ GraphicsWindow.PenColor = "gray"  
+ GraphicsWindow.DrawRectangle (12, 190, 300, 320)
